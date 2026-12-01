@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T23:32:50.510069Z",
+  "generated_at": "2026-12-01T14:44:39.268545Z",
   "sites": [
     {
       "site_id": "techurls",
       "site_name": "TechURLs",
       "ok": true,
       "item_count": 405,
-      "duration_ms": 487,
+      "duration_ms": 553,
       "error": null
     },
     {
@@ -14,7 +14,7 @@
       "site_name": "Buzzing",
       "ok": true,
       "item_count": 744,
-      "duration_ms": 612,
+      "duration_ms": 343,
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "site_name": "Info Flow",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 313,
+      "duration_ms": 570,
       "error": "526 Server Error: <none> for url: https://iris.findtruman.io/web/info_flow"
     },
     {
@@ -30,23 +30,23 @@
       "site_name": "BestBlogs",
       "ok": true,
       "item_count": 1,
-      "duration_ms": 923,
+      "duration_ms": 506,
       "error": null
     },
     {
       "site_id": "tophub",
       "site_name": "TopHub",
       "ok": true,
-      "item_count": 2990,
-      "duration_ms": 1225,
+      "item_count": 3041,
+      "duration_ms": 1235,
       "error": null
     },
     {
       "site_id": "zeli",
       "site_name": "Zeli",
       "ok": true,
-      "item_count": 78,
-      "duration_ms": 1000,
+      "item_count": 80,
+      "duration_ms": 574,
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "site_name": "AI HubToday",
       "ok": false,
       "item_count": 0,
-      "duration_ms": 5368,
+      "duration_ms": 5856,
       "error": "HTTPSConnectionPool(host='ai.hubtoday.app', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)')))"
     },
     {
@@ -62,7 +62,7 @@
       "site_name": "AIbase",
       "ok": true,
       "item_count": 20,
-      "duration_ms": 1009,
+      "duration_ms": 1268,
       "error": null
     },
     {
@@ -70,7 +70,7 @@
       "site_name": "AI今日热榜",
       "ok": true,
       "item_count": 0,
-      "duration_ms": 693,
+      "duration_ms": 594,
       "error": null
     },
     {
@@ -78,7 +78,7 @@
       "site_name": "NewsNow",
       "ok": true,
       "item_count": 126,
-      "duration_ms": 1548,
+      "duration_ms": 1163,
       "error": null
     }
   ],
@@ -90,9 +90,9 @@
   "zero_item_sites": [
     "aihot"
   ],
-  "fetched_raw_items": 4364,
-  "items_before_topic_filter": 2278,
-  "items_in_24h": 280,
+  "fetched_raw_items": 4417,
+  "items_before_topic_filter": 2776,
+  "items_in_24h": 446,
   "rss_opml": {
     "enabled": false,
     "path": null,
