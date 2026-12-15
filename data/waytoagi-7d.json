@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-14T16:07:43.488323Z",
+  "generated_at": "2026-12-15T12:55:21.979550Z",
   "timezone": "Asia/Shanghai",
   "root_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
   "history_url": "https://waytoagi.feishu.cn/wiki/FjiOwWp2giA7hRk6jjfcPioCnAc",
   "window_days": 7,
   "latest_date": "2026-12-14",
-  "count_today": 6,
+  "count_today": 7,
   "updates_today": [
     {
       "date": "2026-12-14",
@@ -24,6 +24,11 @@
     },
     {
       "date": "2026-12-14",
+      "title": "作者用 H3 实测了 100 组运镜提示词，涵盖基础推拉、环绕跟拍、转场变焦、无人机航拍等 10 大类。其中 88 组完全通过，另外 12 组也逐一标注了失败原因和修改方法。文末还总结了 5 条避坑经验，大部分提示词只需替换主体和场景就能直接复用。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-14",
       "title": "为什么有些产品界面看起来很精致，用起来却处处别扭？UI 决定产品长什么样，UX 则决定产品好不好用。作者从用户的一次完整操作出发，结合真实案例，拆解了那些影响使用体验的设计细节。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
@@ -38,7 +43,7 @@
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     }
   ],
-  "count_7d": 41,
+  "count_7d": 42,
   "updates_7d": [
     {
       "date": "2026-12-14",
@@ -53,6 +58,11 @@
     {
       "date": "2026-12-14",
       "title": "做 AI 视频时，经常能刷到让人眼前一亮的画风，却不知道叫什么，更不知道该怎么用提示词还原。继上期分享 13 种私藏画风后，作者又整理了 19 种美术风格、19 张高清参考图和 77 组中文提示词，每种画风都标注了适合的创作题材。一起来看看！",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "作者用 H3 实测了 100 组运镜提示词，涵盖基础推拉、环绕跟拍、转场变焦、无人机航拍等 10 大类。其中 88 组完全通过，另外 12 组也逐一标注了失败原因和修改方法。文末还总结了 5 条避坑经验，大部分提示词只需替换主体和场景就能直接复用。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview"
     },
     {
